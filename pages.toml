@@ -1,0 +1,67 @@
+# Pages to watch. Each [[page]] needs a name (lowercase, digits, hyphens; used
+# for file names) and a url. Optional settings:
+#   start      regex: compare only from the first line that matches it (skips
+#              the site's menus); if no line matches, the run reports an error
+#   end        regex: stop at the first later line that matches it
+#   ignore     list of regexes: drop matching lines before comparing
+#   timeout_ms how long Context.dev may take for this page (default 30000)
+#
+# These are the hook documentation pages for the coding agents that Agentmetry
+# records, as listed in its docs/agent-coverage.md. The start patterns match
+# each page's main heading as of 6 December 2026.
+
+[[page]]
+name = "claude-code-hooks"
+url = "https://code.claude.com/docs/en/hooks"
+start = "^# Hooks reference"
+
+[[page]]
+name = "codex-hooks"
+url = "https://developers.openai.com/codex/hooks"
+start = "^# Hooks$"
+
+# On 6 December 2026 this URL answered with a permanent redirect (308) to
+# https://docs.grok.com/build/agents-window/hooks ("Agents Window hooks").
+[[page]]
+name = "cursor-hooks"
+url = "https://cursor.com/docs/hooks"
+start = "^# \\[?Agents Window hooks"
+
+[[page]]
+name = "copilot-hooks-reference"
+url = "https://docs.github.com/en/copilot/reference/hooks-reference"
+start = "^# GitHub Copilot hooks reference"
+ignore = ["©"]
+
+[[page]]
+name = "vscode-agent-hooks"
+url = "https://code.visualstudio.com/docs/agent-customization/hooks"
+start = "^# Configure agent hooks"
+
+[[page]]
+name = "antigravity-hooks"
+url = "https://antigravity.google/docs/hooks/"
+start = "^# Hooks$"
+
+[[page]]
+name = "qwen-code-hooks"
+url = "https://qwenlm.github.io/qwen-code-docs/en/users/features/hooks/"
+start = "^# Qwen Code Hooks"
+
+[[page]]
+name = "kimi-code-hooks"
+url = "https://www.kimi.com/code/docs/en/kimi-code-cli/customization/hooks.html"
+start = "^# Hooks$"
+
+[[page]]
+name = "qoder-hooks"
+url = "https://docs.qoder.com/cli/hooks"
+start = "^# Hooks$"
+ignore = ["©"]
+
+# Timed out at 30 seconds on the first run, 6 December 2026.
+[[page]]
+name = "codebuddy-hooks"
+url = "https://www.codebuddy.ai/docs/cli/hooks"
+start = "^# Hooks Reference"
+timeout_ms = 90000
